@@ -974,7 +974,7 @@ body {
 }
 .message {
   position: absolute;
-  bottom: 5%;   /* push it near the bottom */
+  top: 8%;
   width: 100%;
   text-align: center;
   z-index: 1000; /* stays above flowers */
